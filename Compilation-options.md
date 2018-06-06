@@ -10,7 +10,9 @@
 | BUILD_examples  | OFF\ON  | build the examples for expat library  |
 | BUILD_tests  | OFF\ON  | build the tests for expat library  |
 | BUILD_shared  | OFF\ON  | build a shared expat library  |
-
+| CCACHE_FOUND  | CCACHE_FOUND-FOUND\NOTFOUND  | If the cache is found - use CCache for compilation.  |
+| CMAKE_BUILD_TYPE  | None\Debug\Release\RelWithDebInfo\MinSizeRel  | Choose the type of build  |
+| CMAKE_INSTALL_PREFIX  | path (/usr/local)  | Specify the install location  |
 | TELEMETRY_MONITOR  | OFF\ON  | Enable profiling time test util  |
 | ENABLE_LOG  | OFF\ON  | Logging feature  |
 | ENABLE_GCOV  | OFF\ON  | gcov code coverage feature  |
