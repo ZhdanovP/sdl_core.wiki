@@ -34,3 +34,20 @@
 | XML_CONTEXT_BYTES  | nubmer of bytes (1024)  | Define to specify how much context to retain around the current parse point  |
 | XML_DTD  | OFF\ON  | Define to make parameter entity parsing functionality available  |
 | XML_NS  | OFF\ON  | Define to make XML Namespaces functionality available  |
+
+| OS_TYPE_OPTION  | QNX  | set build process for QNX or not  |
+| HMI_TYPE_OPTION  | NONE  | select HMI none or select HTML5 HMI othervice  |
+| TARGET_OPTION  | -  | **not used**  |
+| MEDIA_MODE_OPTION  | EXTENDED_MEDIA  | select extended media mode  |
+| HMI_ADAPTER_OPTION  | MESSAGEBROKER\DBUS  | Selected HMI adapter  |
+| ENABLE_TESTS_OPTION  | TESTS_OFF\TESTS_ON  | Unit tests  |
+| ENABLE_LOG_OPTION  | LOG_OFF  | Log is turned off  |
+| ARCH_TYPE_OPTION  | x86/armv7  | HW architecture defenition  |
+| POLICY_OPTION  | -  | **not used**  |
+| SECURITY_OPTION  | SEC_OFF  | Security is turned OFF  |
+
+| COMPONENTS_DIR  | web  | Directory with SDL components  |
+| SNAPSHOT_TAG  | web  | Choose the HMI type  |
+| COMPONENTS_DIR  | web  | Choose the HMI type  |
+| CMAKE_CXX_COMPILER  | web  | Choose the HMI type  |
+| BUILDDIR  | web  | Choose the HMI type  |
