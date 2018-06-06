@@ -34,7 +34,6 @@
 | XML_CONTEXT_BYTES  | nubmer of bytes (1024)  | Define to specify how much context to retain around the current parse point  |
 | XML_DTD  | OFF\ON  | Define to make parameter entity parsing functionality available  |
 | XML_NS  | OFF\ON  | Define to make XML Namespaces functionality available  |
-
 | OS_TYPE_OPTION  | QNX  | set build process for QNX or not  |
 | HMI_TYPE_OPTION  | NONE  | select HMI none or select HTML5 HMI othervice  |
 | TARGET_OPTION  | -  | **not used**  |
