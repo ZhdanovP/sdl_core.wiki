@@ -6,15 +6,21 @@
 | BUILD_USB_SUPPORT  | OFF\ON  | libusb support  |
 | BUILD_BACKTRACE_SUPPORT  | OFF\ON  | backtrace support  |
 | BUILD_TESTS  | OFF\ON  | Possibility to build and run tests  |
-| TELEMETRY_MONITOR  | Values  | Description  |
-| ENABLE_LOG  | Values  | Description  |
-| ENABLE_GCOV  | Values  | Description  |
-| ENABLE_SANITIZE  | Values  | Description  |
-| ENABLE_SECURITY  | Values  | Description  |
-| ENABLE_HMI_PTU_DECRYPTION  | Values  | Description  |
-| REMOTE_CONTROL  | Values  | Description  |
-| USE_COTIRE  | Values  | Description  |
-| USE_GOLD_LD  | Values  | Description  |
-| USE_CCACHE  | Values  | Description  |
-| USE_DISTCC  | Values  | Description  |
-| HMI  | web  | HMI type  |
+| BUILD_tools  | OFF\ON  | build the xmlwf tool for expat library  |
+| BUILD_examples  | OFF\ON  | build the examples for expat library  |
+| BUILD_tests  | OFF\ON  | build the tests for expat library  |
+| BUILD_shared  | OFF\ON  | build a shared expat library  |
+
+| TELEMETRY_MONITOR  | OFF\ON  | Enable profiling time test util  |
+| ENABLE_LOG  | OFF\ON  | Logging feature  |
+| ENABLE_GCOV  | OFF\ON  | gcov code coverage feature  |
+| ENABLE_SANITIZE  | OFF\ON  | Sanitize tool  |
+| ENABLE_SECURITY  | OFF\ON  | Security Ford protocol protection  |
+| ENABLE_HMI_PTU_DECRYPTION  | OFF\ON  | Policy table update parsed by hmi  |
+| REMOTE_CONTROL  | OFF\ON  | Enable Reverse functionality  |
+| USE_COTIRE  | OFF\ON  | Use Cotire to speed up build (currently only for commands tests)  |
+| USE_GOLD_LD  | OFF\ON  | Use gold linker intead of GNU linker  |
+| USE_CCACHE  | OFF\ON  | Turn on\off ccache usage  |
+| USE_DISTCC  | OFF\ON  | Turn on\off distributed build_usage  |
+| HMI  | web  | Choose the HMI type  |
+
