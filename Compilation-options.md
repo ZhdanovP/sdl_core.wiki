@@ -31,7 +31,6 @@
 | CMAKE_OBJDUMP  | path  | Path to a program  |
 | CMAKE_RANLIB  | path  | Path to a program  |
 | CMAKE_STRIP  | path  | Path to a program  |
-| CMAKE_VERBOSE_MAKEFILE  | TRUE\FALSE  | If this value is on, makefiles will be generated without the .SILENT directive, and all commands will be echoed to the console during the make.  This is useful for debugging only. With Visual Studio IDE projects all commands are done without /nologo.  |
 | CMAKE_BUILD_TYPE  | None\Debug\Release\RelWithDebInfo\MinSizeRel  | Choose the type of build  |
 | CMAKE_INSTALL_PREFIX  | path (/usr/local)  | Specify the install location  |
 | CMAKE_CXX_COMPILER  | compiler (g++-4.9)  | Specify the compilator and it's version |
