@@ -12,16 +12,16 @@
 | BUILD_shared  | OFF\ON  | build a shared expat library  |
 | Boost_INCLUDE_DIR  | path to include dir  | Path to a boost include files  |
 | CMAKE_AR  | path  | Path to a program  |
-| CMAKE_CXX_FLAGS  | keys for cmake  | Flags used by the compiler during all build types  |
-| CMAKE_CXX_FLAGS_DEBUG  | -g  | Flags used by the compiler during debug builds  |
-| CMAKE_CXX_FLAGS_MINSIZEREL  | -Os -DNDEBUG  | Flags used by the compiler during release builds for minimum size  |
-| CMAKE_CXX_FLAGS_RELEASE  | -O3 -DNDEBUG  | Flags used by the compiler during release builds  |
-| CMAKE_CXX_FLAGS_RELWITHDEBINFO  | -O2 -g -DNDEBUG  | Flags used by the compiler during release builds with debug info  |
+| CMAKE_CXX_FLAGS  | cmake keys  | Flags used by the compiler during all build types  |
+| CMAKE_CXX_FLAGS_DEBUG  | cmake keys  | Flags used by the compiler during debug builds  |
+| CMAKE_CXX_FLAGS_MINSIZEREL  | cmake keys(-Os -DNDEBUG)  | Flags used by the compiler during release builds for minimum size  |
+| CMAKE_CXX_FLAGS_RELEASE  | cmake keys(-O3 -DNDEBUG)  | Flags used by the compiler during release builds  |
+| CMAKE_CXX_FLAGS_RELWITHDEBINFO  | cmake keys(-O2 -g -DNDEBUG)  | Flags used by the compiler during release builds with debug info  |
 | CMAKE_C_COMPILER  | path  | path to C compiler  |
-| CMAKE_C_FLAGS_DEBUG  | -g  | Flags used by the compiler during debug builds  |
-| CMAKE_C_FLAGS_MINSIZEREL  | -Os -DNDEBUG  | Flags used by the compiler during release builds for minimum size  |
-| CMAKE_C_FLAGS_RELEASE  | -O3 -DNDEBUG  | Flags used by the compiler during release builds  |
-| CMAKE_C_FLAGS_RELWITHDEBINFO  | -O2 -g -DNDEBUG  | Flags used by the compiler during release builds with debug info  |
+| CMAKE_C_FLAGS_DEBUG  | cmake keys(-g)  | Flags used by the compiler during debug builds  |
+| CMAKE_C_FLAGS_MINSIZEREL  | cmake keys(-Os -DNDEBUG)  | Flags used by the compiler during release builds for minimum size  |
+| CMAKE_C_FLAGS_RELEASE  | cmake keys(-O3 -DNDEBUG)  | Flags used by the compiler during release builds  |
+| CMAKE_C_FLAGS_RELWITHDEBINFO  | cmake keys(-O2 -g -DNDEBUG)  | Flags used by the compiler during release builds with debug info  |
 | CMAKE_EXE_LINKER_FLAGS  | keys for cmake  | Flags used by the linker  |
 | CMAKE_INSTALL_PREFIX  | path  | Install path prefix, prepended onto install directories  |
 | CMAKE_LINKER  | path  | Path to a program  |
@@ -35,6 +35,8 @@
 | CMAKE_BUILD_TYPE  | None\Debug\Release\RelWithDebInfo\MinSizeRel  | Choose the type of build  |
 | CMAKE_INSTALL_PREFIX  | path (/usr/local)  | Specify the install location  |
 | CMAKE_CXX_COMPILER  | compiler (g++-4.9)  | Specify the compilator and it's version |
+| CMAKE_SKIP_BUILD_RPATH  | TRUE\FALSE  | Use, i.e. don't skip the full RPATH for the build tree  |
+| CMAKE_SYSTEM_NAME  | Linux\QNX  | Specify system name  |
 | DOXYGEN_EXECUTABLE  | DOXYGEN_EXECUTABLE-FOUND\NOTFOUND  | Doxygen documentation generation tool (http://www.doxygen.org)  |
 | EMHASHMAP_LIB  | EMHASHMAP_LIB-FOUND\NOTFOUND  | Path to a library  |
 | ENABLE_LOG  | OFF\ON  |Logging feature  |
@@ -82,8 +84,6 @@
 | HMI_DBUS_API  | OFF\ON  | Support or not HMI Dbus  |
 | HMI_JSON_API  | OFF\ON  | Support or not HMI Json  |
 | GCOV_FLAGS  | string(-ftest-coverage -fprofile-arcs or empty)  | Configure flags for gcov when the code coverage config is enabled  |
-| CMAKE_SKIP_BUILD_RPATH  | TRUE\FALSE  | Use, i.e. don't skip the full RPATH for the build tree  |
-| CMAKE_SYSTEM_NAME  | Linux\QNX  | Specify system name  |
 | APU_HAVE_CRYPTO  | OFF\ON  | Crypto support  |
 | APU_HAVE_ODBC  | OFF\ON  | Build ODBC DBD driver  |
 | APR_HAS_LDAP  | OFF\ON  | LDAP support  |
