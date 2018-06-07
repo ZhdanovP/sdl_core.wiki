@@ -61,6 +61,10 @@
 | CMAKE_STATIC_LINKER_FLAGS_RELEASE  | -  | Flags used by the linker during release builds  |
 | CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO  | -  | Flags used by the linker during Release with Debug Info builds  |
 | CMAKE_STRIP  | path  | Path to a program  |
+| CMAKE_VERBOSE_MAKEFILE  | TRUE\FALSE  | If this value is on, makefiles will be generated without the .SILENT directive, and all commands will be echoed to the console during the make.  This is useful for debugging only. With Visual Studio IDE projects all commands are done without /nologo.  |
+| ConfigProfile_LIB_DEPENDS  | names (general;Utils;)  | Dependencies for the target  |
+| DOXYGEN_DOT_EXECUTABLE  | DOXYGEN_DOT_EXECUTABLE-FOUND\NOTFOUND  | Graphviz Dot tool for using Doxygen  |
+
 
 | CCACHE_FOUND  | CCACHE_FOUND-FOUND\NOTFOUND  | If the cache is found - use CCache for compilation.  |
 | CMAKE_BUILD_TYPE  | None\Debug\Release\RelWithDebInfo\MinSizeRel  | Choose the type of build  |
