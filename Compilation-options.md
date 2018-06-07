@@ -10,6 +10,20 @@
 | BUILD_examples  | OFF\ON  | build the examples for expat library  |
 | BUILD_tests  | OFF\ON  | build the tests for expat library  |
 | BUILD_shared  | OFF\ON  | build a shared expat library  |
+
+| Boost_DIR  | Boost_DIR-NOTFOUND\FOUND  | Path to a library  |
+| Boost_INCLUDE_DIR  | path to include dir  | Path to a boost include files  |
+| Boost_LIBRARY_DIR_DEBUG  | path to lib dir DEBUG  | Path to a boost lib files  |
+| Boost_LIBRARY_DIR_RELEASE  | path to lib dir RELEASE  | Path to a boost lib files  |
+| Boost_SYSTEM_LIBRARY_DEBUG  | path  | Boost system library (debug)  |
+| Boost_SYSTEM_LIBRARY_RELEASE  | path  | Boost system library (release)  |
+| CMAKE_AR  | path  | Path to a program  |
+| CMAKE_AR  | path  | Path to a program  |
+| CMAKE_AR  | path  | Path to a program  |
+| CMAKE_AR  | path  | Path to a program  |
+| CMAKE_AR  | path  | Path to a program  |
+| CMAKE_AR  | path  | Path to a program  |
+
 | CCACHE_FOUND  | CCACHE_FOUND-FOUND\NOTFOUND  | If the cache is found - use CCache for compilation.  |
 | CMAKE_BUILD_TYPE  | None\Debug\Release\RelWithDebInfo\MinSizeRel  | Choose the type of build  |
 | CMAKE_INSTALL_PREFIX  | path (/usr/local)  | Specify the install location  |
