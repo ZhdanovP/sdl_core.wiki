@@ -10,7 +10,6 @@
 | BUILD_examples  | OFF\ON  | build the examples for expat library  |
 | BUILD_tests  | OFF\ON  | build the tests for expat library  |
 | BUILD_shared  | OFF\ON  | build a shared expat library  |
-
 | Boost_DIR  | Boost_DIR-NOTFOUND\FOUND  | Path to a library  |
 | Boost_INCLUDE_DIR  | path to include dir  | Path to a boost include files  |
 | Boost_LIBRARY_DIR_DEBUG  | path to lib dir DEBUG  | Path to a boost lib files  |
