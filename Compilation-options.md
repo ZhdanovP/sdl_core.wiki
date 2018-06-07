@@ -64,6 +64,49 @@
 | CMAKE_VERBOSE_MAKEFILE  | TRUE\FALSE  | If this value is on, makefiles will be generated without the .SILENT directive, and all commands will be echoed to the console during the make.  This is useful for debugging only. With Visual Studio IDE projects all commands are done without /nologo.  |
 | ConfigProfile_LIB_DEPENDS  | names (general;Utils;)  | Dependencies for the target  |
 | DOXYGEN_DOT_EXECUTABLE  | DOXYGEN_DOT_EXECUTABLE-FOUND\NOTFOUND  | Graphviz Dot tool for using Doxygen  |
+| DOXYGEN_EXECUTABLE  | DOXYGEN_EXECUTABLE-FOUND\NOTFOUND  | Doxygen documentation generation tool (http://www.doxygen.org)  |
+| EMHASHMAP_LIB  | EMHASHMAP_LIB-FOUND\NOTFOUND  | Path to a library  |
+| ENABLE_LOG  | OFF\ON  |Logging feature  |
+| FunctionalModule_LIB_DEPENDS  | names (general;ApplicationManager)  | Dependencies for the target  |
+| GIT_EXECUTABLE  | path  | Git command line client  |
+| HMIMessageHandler_LIB_DEPENDS  | names (general;Utils)  | Dependencies for the target  |
+| HMI_API_LIB_DEPENDS  | names (general;Utils)  | Dependencies for the target  |
+| MOBILE_API_LIB_DEPENDS  | names (general;Utils)  | Dependencies for the target  |
+| MediaManager_LIB_DEPENDS  | names (general;MOBILE_API)  | Dependencies for the target  |
+| MessageHelper_LIB_DEPENDS  | names (general;HMI_API)  | Dependencies for the target  |
+| OPENSSL_CRYPTO_LIBRARY  | path  | Path to a library  |
+| OPENSSL_INCLUDE_DIR  | path  | Path to a library  |
+| OPENSSL_SSL_LIBRARY  | path  | Path to a library  |
+| PKG_CONFIG_EXECUTABLE  | path  | pkg-config executable  |
+| PYTHON_EXECUTABLE  | path  | Path to a python program  |
+| Policy_LIB_DEPENDS  | names (general;ConfigProfile)  | Dependencies for the target  |
+| ProtocolHandler_LIB_DEPENDS  | names (general;Utils)  | Dependencies for the target  |
+| ProtocolLibrary_LIB_DEPENDS  | names (general;ConfigProfile)   | Dependencies for the target  |
+| REMOTE_CONTROL  | OFF\ON  | Enable Reverse functionality  |
+| RemoteControlModule_LIB_DEPENDS  | names (general;jsoncpp)  | Dependencies for the target  |
+| Resumption_LIB_DEPENDS  | names (general;Utils)  | Dependencies for the target  |
+| SecurityManager_LIB_DEPENDS  | names (general;Utils)  | Dependencies for the target  |
+| SmartObjects_LIB_DEPENDS  | names (general;Utils)  | Dependencies for the target  |
+| TELEMETRY_MONITOR  | OFF\ON  | Enable profiling time test util  |
+| TelemetryMonitor_LIB_DEPENDS  | names (general;HMI_API)  | Dependencies for the target  |
+| TransportManager_LIB_DEPENDS  | names (general;ProtocolLibrary)  | Dependencies for the target  |
+| UsageStatistics_LIB_DEPENDS  | names (general;Utils)  | Dependencies for the target  |
+| Utils_LIB_DEPENDS  | names (general;log4cxx)  | Dependencies for the target  |
+| appenders_LIB_DEPENDS  | names (general;log4cxx)  | Dependencies for the target  |
+| connectionHandler_LIB_DEPENDS  | names (general;ProtocolLibrary)  | Dependencies for the target  |
+| dbms_LIB_DEPENDS  | names (general;Utils)  | Dependencies for the target  |
+| encryption_LIB_DEPENDS  | names (general;crypto)  | Dependencies for the target  |
+| expat_BINARY_DIR  | path  | Value Computed by CMake  |
+| expat_LIB_DEPENDS  | -  | Dependencies for the target  |
+| expat_SOURCE_DIR  | path  | Dependencies for the target  |
+| formatters_LIB_DEPENDS  | names (general;Utils)  | Dependencies for the target  |
+| jsoncpp_LIB_DEPENDS  | -  | Dependencies for the target  |
+| policy_struct_LIB_DEPENDS  | names (general;Utils)  | Dependencies for the target  |
+| rpc_base_LIB_DEPENDS  | names (general;jsoncpp)  | Dependencies for the target  |
+| smartDeviceLinkCore_BINARY_DIR  | path  | Value Computed by CMake  |
+| smartDeviceLinkCore_SOURCE_DIR  | path  | Value Computed by CMake  |
+| v4_protocol_v1_2_no_extra_LIB_DEPENDS  | names (general;Utils)  | Dependencies for the target  |
+
 
 
 | CCACHE_FOUND  | CCACHE_FOUND-FOUND\NOTFOUND  | If the cache is found - use CCache for compilation.  |
@@ -79,10 +122,8 @@
 | EXTENDED_POLICY  | PROPRIETARY\HTTP\EXTERNAL_PROPRIETARY  | Policy mode  |
 | SQLITE3_INCLUDE_DIRS  | path  | the Sqlite3 include directory  |
 | SQLITE3_LIBRARY  | library name  | names of allowed sqlite3 library  |
-| TELEMETRY_MONITOR  | OFF\ON  | Enable profiling time test util  |
 | UDEV_INCLUDE_DIR  | path  | where to find header files  |
 | UDEV_LIBRARIES  | library names | the libraries to link against udev  |
-| REMOTE_CONTROL  | OFF\ON  | Enable Reverse functionality  |
 | USE_COTIRE  | OFF\ON  | Use Cotire to speed up build (currently only for commands tests)  |
 | USE_GOLD_LD  | OFF\ON  | Use gold linker intead of GNU linker  |
 | USE_CCACHE  | OFF\ON  | Turn on\off ccache usage  |
@@ -104,3 +145,5 @@
 | COMPONENTS_DIR  | path  | Directory with SDL components  |
 | SNAPSHOT_TAG  | -  | **not used**  |
 | BUILDDIR  | -  | **not used**  |
+
+## INTERNAL cache options
