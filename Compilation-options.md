@@ -18,11 +18,14 @@
 | Boost_SYSTEM_LIBRARY_DEBUG  | path  | Boost system library (debug)  |
 | Boost_SYSTEM_LIBRARY_RELEASE  | path  | Boost system library (release)  |
 | CMAKE_AR  | path  | Path to a program  |
-| CMAKE_AR  | path  | Path to a program  |
-| CMAKE_AR  | path  | Path to a program  |
-| CMAKE_AR  | path  | Path to a program  |
-| CMAKE_AR  | path  | Path to a program  |
-| CMAKE_AR  | path  | Path to a program  |
+| CMAKE_COLOR_MAKEFILE  | ON\OFF  | Enable/Disable color output during build  |
+| CMAKE_CXX_FLAGS  | -  | Flags used by the compiler during all build types  |
+| CMAKE_CXX_FLAGS_DEBUG  | -g  | Flags used by the compiler during debug builds  |
+| CMAKE_CXX_FLAGS_MINSIZEREL  | -Os -DNDEBUG  | Flags used by the compiler during release builds for minimum size  |
+| CMAKE_CXX_FLAGS_RELEASE  | -O3 -DNDEBUG  | Flags used by the compiler during release builds  |
+| CMAKE_CXX_FLAGS_RELWITHDEBINFO  | -O2 -g -DNDEBUG  | Flags used by the compiler during release builds with debug info  |
+| CMAKE_C_COMPILER  | path  | path to C compiler  |
+| CMAKE_C_FLAGS  | -  | -  |
 
 | CCACHE_FOUND  | CCACHE_FOUND-FOUND\NOTFOUND  | If the cache is found - use CCache for compilation.  |
 | CMAKE_BUILD_TYPE  | None\Debug\Release\RelWithDebInfo\MinSizeRel  | Choose the type of build  |
