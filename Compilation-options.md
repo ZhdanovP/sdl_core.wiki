@@ -61,7 +61,7 @@
 | USE_DISTCC  | OFF\ON  | Turn on\off distributed build_usage  |
 | HMI  | web\no  | Choose the HMI type  |
 | XML_CONTEXT_BYTES  | nubmer of bytes (1024)  | Define to specify how much context to retain around the current parse point  |
-| **XML_DTD**  | OFF\ON  | Define to make parameter entity parsing functionality available  |
+| XML_DTD  | OFF\ON  | Define to make parameter entity parsing functionality available  |
 | XML_NS  | OFF\ON  | Define to make XML Namespaces functionality available  |
 | OS_TYPE_OPTION  | QNX  | set build process for QNX or not  |
 | HMI_TYPE_OPTION  | NONE  | select HMI none or select HTML5 HMI othervice  |
@@ -76,3 +76,26 @@
 | COMPONENTS_DIR  | path  | Directory with SDL components  |
 | SNAPSHOT_TAG  | -  | **not used**  |
 | BUILDDIR  | -  | **not used**  |
+| pugixml_SOURCE_DIR  | path  | Path to pugixml directory  |
+| intergen_SOURCE_DIR  | path  | Path to intergen directory  |
+| TEST_HMI_INTERFACES  | common\buttons\navigation\basic_communication\tts\ui  | interfaces which should be generated from test_interface.xml  |
+| HMI_DBUS_API  | OFF\ON  | Support or not HMI Dbus  |
+| HMI_JSON_API  | OFF\ON  | Support or not HMI Json  |
+| GCOV_FLAGS  | string(-ftest-coverage -fprofile-arcs or empty)  | Configure flags for gcov when the code coverage config is enabled  |
+| CMAKE_SKIP_BUILD_RPATH  | TRUE\FALSE  | Use, i.e. don't skip the full RPATH for the build tree  |
+| CMAKE_SYSTEM_NAME  | Linux\QNX  | Specify system name  |
+| APU_HAVE_CRYPTO  | OFF\ON  | Crypto support  |
+| APU_HAVE_ODBC  | OFF\ON  | Build ODBC DBD driver  |
+| APR_HAS_LDAP  | OFF\ON  | LDAP support  |
+| LDAP_LIBRARIES  | path to libs  | Path to LDAP libs  |
+| XMLLIB_LIBRARIES  | path to libs  | Path to XML libs  |
+| APR_BUILD_TESTAPR  | OFF\ON  | Build the test suite  |
+| TEST_STATIC_LIBS  | OFF\ON  | Test programs use APR static libraries instead of shared libraries?  |
+| APR_HAVE_IPV6  | OFF\ON  | IPv6 support  |
+| INSTALL_PDB  | OFF\ON  | Install .pdb files (if generated)  |
+
+
+INSTALL_PDB
+
+
+
