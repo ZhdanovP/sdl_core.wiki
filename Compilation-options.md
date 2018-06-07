@@ -25,7 +25,42 @@
 | CMAKE_CXX_FLAGS_RELEASE  | -O3 -DNDEBUG  | Flags used by the compiler during release builds  |
 | CMAKE_CXX_FLAGS_RELWITHDEBINFO  | -O2 -g -DNDEBUG  | Flags used by the compiler during release builds with debug info  |
 | CMAKE_C_COMPILER  | path  | path to C compiler  |
-| CMAKE_C_FLAGS  | -  | -  |
+| CMAKE_C_FLAGS_DEBUG  | -g  | Flags used by the compiler during debug builds  |
+| CMAKE_C_FLAGS_MINSIZEREL  | -Os -DNDEBUG  | Flags used by the compiler during release builds for minimum size  |
+| CMAKE_C_FLAGS_RELEASE  | -O3 -DNDEBUG  | Flags used by the compiler during release builds  |
+| CMAKE_C_FLAGS_RELWITHDEBINFO  | -O2 -g -DNDEBUG  | Flags used by the compiler during release builds with debug info  |
+| CMAKE_EXE_LINKER_FLAGS  | -  | Flags used by the linker  |
+| CMAKE_EXE_LINKER_FLAGS_DEBUG  | -  | Flags used by the linker during debug builds  |
+| CMAKE_EXE_LINKER_FLAGS_MINSIZEREL  | -  | Flags used by the linker during release minsize builds  |
+| CMAKE_EXE_LINKER_FLAGS_RELEASE  | -  | Flags used by the linker during release builds  |
+| CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO  | -  | Flags used by the linker during Release with Debug Info builds  |
+| CMAKE_EXPORT_COMPILE_COMMANDS  | OFF\ON  | Enable/Disable output of compile commands during generation  |
+| CMAKE_INSTALL_PREFIX  | path  | Install path prefix, prepended onto install directories  |
+| CMAKE_LINKER  | path  | Path to a program  |
+| CMAKE_MAKE_PROGRAM  | path  | Path to a program  |
+| CMAKE_MODULE_LINKER_FLAGS  | -  | Flags used by the linker during the creation of modules  |
+| CMAKE_MODULE_LINKER_FLAGS_DEBUG  | -  | Flags used by the linker during debug builds  |
+| CMAKE_MODULE_LINKER_FLAGS_MINSIZEREL  | -  | Flags used by the linker during release minsize builds  |
+| CMAKE_MODULE_LINKER_FLAGS_RELEASE  | -  | Flags used by the linker during release builds  |
+| CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO  | -  | Flags used by the linker during Release with Debug Info builds  |
+| CMAKE_NM  | path  | Path to a program  |
+| CMAKE_OBJCOPY  | path  | Path to a program  |
+| CMAKE_OBJDUMP  | path  | Path to a program  |
+| CMAKE_PROJECT_NAME  | path  | Value Computed by CMake  |
+| CMAKE_RANLIB  | path  | Path to a program  |
+| CMAKE_SHARED_LINKER_FLAGS  | -  | Flags used by the linker during the creation of dll's  |
+| CMAKE_SHARED_LINKER_FLAGS_DEBUG  | -  | Flags used by the linker during debug builds  |
+| CMAKE_SHARED_LINKER_FLAGS_MINSIZEREL  | -  | Flags used by the linker during release minsize builds  |
+| CMAKE_SHARED_LINKER_FLAGS_RELEASE  | -  | Flags used by the linker during release builds  |
+| CMAKE_SHARED_LINKER_FLAGS_RELWITHDEBINFO  | -  | Flags used by the linker during Release with Debug Info builds  |
+| CMAKE_SKIP_INSTALL_RPATH  | OFF\ON  | If set, runtime paths are not added when installing shared libraries, but are added when building  |
+| CMAKE_SKIP_RPATH  | OFF\ON  | If set, runtime paths are not added when using shared libraries  |
+| CMAKE_STATIC_LINKER_FLAGS  | -  | Flags used by the linker during the creation of static libraries  |
+| CMAKE_STATIC_LINKER_FLAGS_DEBUG  | -  | Flags used by the linker during debug builds  |
+| CMAKE_STATIC_LINKER_FLAGS_MINSIZEREL  | -  | Flags used by the linker during release minsize builds  |
+| CMAKE_STATIC_LINKER_FLAGS_RELEASE  | -  | Flags used by the linker during release builds  |
+| CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO  | -  | Flags used by the linker during Release with Debug Info builds  |
+| CMAKE_STRIP  | path  | Path to a program  |
 
 | CCACHE_FOUND  | CCACHE_FOUND-FOUND\NOTFOUND  | If the cache is found - use CCache for compilation.  |
 | CMAKE_BUILD_TYPE  | None\Debug\Release\RelWithDebInfo\MinSizeRel  | Choose the type of build  |
