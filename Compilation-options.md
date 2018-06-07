@@ -1,7 +1,7 @@
 | Option  | Values | Description |
 | --- | --- | --- |
 | EXTENDED_MEDIA_MODE  | OFF\ON  | Turn on and off extended Madia Manager features relates to PulseAudio A2DP and GStreamer  |
-| BUILD_SHARED_LIBS  | OFF\ON  | Build all libraries as shared (if ON) or static (if OFF)  |
+| BUILD_SHARED_LIBS  | OFF\ON  | Build shared libraries (DLLs) instead of static library  |
 | BUILD_BT_SUPPORT  | OFF\ON  | Bluetooth support  |
 | BUILD_USB_SUPPORT  | OFF\ON  | libusb support  |
 | BUILD_BACKTRACE_SUPPORT  | OFF\ON  | backtrace support  |
@@ -13,6 +13,7 @@
 | CCACHE_FOUND  | CCACHE_FOUND-FOUND\NOTFOUND  | If the cache is found - use CCache for compilation.  |
 | CMAKE_BUILD_TYPE  | None\Debug\Release\RelWithDebInfo\MinSizeRel  | Choose the type of build  |
 | CMAKE_INSTALL_PREFIX  | path (/usr/local)  | Specify the install location  |
+| CMAKE_CXX_COMPILER  | compiler (g++-4.9)  | Specify the compilator and it's version |
 | ENABLE_LOG  | OFF\ON  | Logging feature  |
 | ENABLE_GCOV  | OFF\ON  | gcov code coverage feature  |
 | ENABLE_SANITIZE  | OFF\ON  | Sanitize tool  |
@@ -20,19 +21,19 @@
 | ENABLE_HMI_PTU_DECRYPTION  | OFF\ON  | Policy table update parsed by hmi  |
 | EXTENDED_MEDIA_MODE  | OFF\ON  | Turn on and off extended Madia Manager features relates to PulseAudio A2DP and GStreamer  |
 | EXTENDED_POLICY  | PROPRIETARY\HTTP\EXTERNAL_PROPRIETARY  | Policy mode  |
-| SQLITE3_INCLUDE_DIR  |   | **not used**  |
-| SQLITE3_LIBRARY  |   | **not used**  |
+| SQLITE3_INCLUDE_DIRS  | path  | the Sqlite3 include directory  |
+| SQLITE3_LIBRARY  | library name  | names of allowed sqlite3 library  |
 | TELEMETRY_MONITOR  | OFF\ON  | Enable profiling time test util  |
-| UDEV_INCLUDE_DIR  |   | **not used**  |
-| UDEV_LIBRARIES  |   | **not used**  |
+| UDEV_INCLUDE_DIR  | path  | where to find header files  |
+| UDEV_LIBRARIES  | library names | the libraries to link against udev  |
 | REMOTE_CONTROL  | OFF\ON  | Enable Reverse functionality  |
 | USE_COTIRE  | OFF\ON  | Use Cotire to speed up build (currently only for commands tests)  |
 | USE_GOLD_LD  | OFF\ON  | Use gold linker intead of GNU linker  |
 | USE_CCACHE  | OFF\ON  | Turn on\off ccache usage  |
 | USE_DISTCC  | OFF\ON  | Turn on\off distributed build_usage  |
-| HMI  | web  | Choose the HMI type  |
+| HMI  | web\no  | Choose the HMI type  |
 | XML_CONTEXT_BYTES  | nubmer of bytes (1024)  | Define to specify how much context to retain around the current parse point  |
-| XML_DTD  | OFF\ON  | Define to make parameter entity parsing functionality available  |
+| **XML_DTD**  | OFF\ON  | Define to make parameter entity parsing functionality available  |
 | XML_NS  | OFF\ON  | Define to make XML Namespaces functionality available  |
 | OS_TYPE_OPTION  | QNX  | set build process for QNX or not  |
 | HMI_TYPE_OPTION  | NONE  | select HMI none or select HTML5 HMI othervice  |
@@ -44,9 +45,6 @@
 | ARCH_TYPE_OPTION  | x86/armv7  | HW architecture defenition  |
 | POLICY_OPTION  | -  | **not used**  |
 | SECURITY_OPTION  | SEC_OFF  | Security is turned OFF  |
-
-| COMPONENTS_DIR  | web  | Directory with SDL components  |
-| SNAPSHOT_TAG  | web  | Choose the HMI type  |
-| COMPONENTS_DIR  | web  | Choose the HMI type  |
-| CMAKE_CXX_COMPILER  | web  | Choose the HMI type  |
-| BUILDDIR  | web  | Choose the HMI type  |
+| COMPONENTS_DIR  | path  | Directory with SDL components  |
+| SNAPSHOT_TAG  | -  | **not used**  |
+| BUILDDIR  | -  | **not used**  |
