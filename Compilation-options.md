@@ -40,7 +40,6 @@
 | EMHASHMAP_LIB  | EMHASHMAP_LIB-FOUND\NOTFOUND  | Path to a library  |
 | ENABLE_LOG  | OFF\ON  |Logging feature  |
 | GIT_EXECUTABLE  | path  | Git command line client  |
-| MOBILE_API_LIB_DEPENDS  | names (general;Utils)  | Dependencies for the target  |
 | PYTHON_EXECUTABLE  | path  | Path to a python program  |
 | REMOTE_CONTROL  | OFF\ON  | Enable Reverse functionality  |
 | TELEMETRY_MONITOR  | OFF\ON  | Enable profiling time test util  |
