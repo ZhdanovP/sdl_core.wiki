@@ -11,6 +11,7 @@
 | BUILD_tests  | OFF\ON  | build the tests for expat library  |
 | BUILD_shared  | OFF\ON  | build a shared expat library  |
 | Boost_INCLUDE_DIR  | path to include dir  | Path to a boost include files  |
+| BSON_LIB  | BSON_LIB-FOUND\NOTFOUND  | Define build bson or not |
 | CMAKE_AR  | path  | Path to a program  |
 | CMAKE_CXX_FLAGS  | cmake keys  | Flags used by the compiler during all build types  |
 | CMAKE_CXX_FLAGS_DEBUG  | cmake keys  | Flags used by the compiler during debug builds  |
@@ -36,7 +37,14 @@
 | CMAKE_CXX_COMPILER  | compiler (g++-4.9)  | Specify the compilator and it's version |
 | CMAKE_SKIP_BUILD_RPATH  | TRUE\FALSE  | Use, i.e. don't skip the full RPATH for the build tree  |
 | CMAKE_SYSTEM_NAME  | Linux\QNX  | Specify system name  |
+| DOXYGEN_FOUND  | OFF\ON  | Specify for generate doxygen directory if its doesn't exist  |
+| DOXYGEN_ENABLE_DIAGRAMS  | OFF\ON  | Enable graphical diagram generation  |
+| DOXYGEN_ENABLE_DIAGRAMS_PARAM  | "YES"\"NO"  | Enable graphical diagram param  |
 | DOXYGEN_EXECUTABLE  | DOXYGEN_EXECUTABLE-FOUND\NOTFOUND  | Doxygen documentation generation tool (http://www.doxygen.org)  |
+| NO_REBUILD_3RD_PARTY  | OFF\ON  | If NO that the NO_REBUILD_3RD_PARTY_LOGGER will be set in ON  |
+| NO_REBUILD_3RD_PARTY_LOGGER  | OFF\ON  | Define rebuild or not 3rd party logger  |
+| APR_INSTALL_PRIVATE_H  | OFF\ON  | Install selected private .h files (for httpd)  |
+| FORCE_3RD_PARTY_DBUS  | OFF\ON  | Define rebuild or not 3ed party dbus  |
 | EMHASHMAP_LIB  | EMHASHMAP_LIB-FOUND\NOTFOUND  | Path to a library  |
 | ENABLE_LOG  | OFF\ON  |Logging feature  |
 | GIT_EXECUTABLE  | path  | Git command line client  |
@@ -91,6 +99,7 @@
 | TEST_STATIC_LIBS  | OFF\ON  | Test programs use APR static libraries instead of shared libraries?  |
 | APR_HAVE_IPV6  | OFF\ON  | IPv6 support  |
 | INSTALL_PDB  | OFF\ON  | Install .pdb files (if generated)  |
+
 
 
 
