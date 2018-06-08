@@ -39,6 +39,7 @@
 | CMAKE_CONFIGURATION_TYPES  | Debug\Release\RelWithDebInfo\etc.  | This specifies what build types (configurations) will be available  |
 | CMAKE_SYSTEM_PROCESSOR  | name  | The name of the CPU CMake is building for  |
 | CMAKE_BUILD_WITH_INSTALL_RPATH  | TRUE\FALSE  | Use the install path for the RPATH  |
+| CMAKE_USE_PTHREADS_INIT  | FALSE\TRUE  | Using pthreads or not  |
 | COMMON_CONFIGURE_FLAGS  | flags such as (--with-apr=../apr-build)  | Uses for define additional flags to CONFIGURE_FLAGS  |
 | CONFIGURE_FLAGS  | flags  | Define the flags for log4cxx  |
 | DOXYGEN_FOUND  | OFF\ON  | Specify for generate doxygen directory if its doesn't exist  |
@@ -99,6 +100,8 @@
 | INSTALL_PDB  | OFF\ON  | Install .pdb files (if generated)  |
 | USE_SOURCE_PERMISSIONS  | OFF\ON  | If USE_SOURCE_PERMISSIONS is specified and FILE_PERMISSIONS is not, file permissions will be copied from the source directory structure  |
 | MIN_WINDOWS_VER  | "Vista"\etc.  | Minimum Windows version  |
+| MSVC  | TRUE\FALSE  | Set to true when the compiler is some version of Microsoft Visual C++ or another compiler simulating Visual C++  |
+| WIN32  | TRUE\FALSE  | True on windows systems, including win64  |
 
 ## Path variables
 
@@ -106,7 +109,6 @@
 | --- | --- |
 | Boost_INCLUDE_DIR  | path to include dir  | Path to a boost include files  |
 | BUILDDIR  | **not used**  |
-| CMAKE_SOURCE_DIR | Path to directory with Cmake |
 | COMPONENTS_DIR  | Directory with SDL components  |
 | SQLITE3_INCLUDE_DIRS  | The Sqlite3 include directory  |
 | UDEV_INCLUDE_DIR  | Where to find header files  |
@@ -129,10 +131,13 @@
 | CMAKE_CURRENT_SOURCE_DIR  | This the full path to the source directory that is currently being processed by cmake.  |
 | ARCHIVE_OUTPUT_DIRECTORY  | Output directory in which to build ARCHIVE target files.  |
 | CMAKE_MODULE_PATH  | List of directories specifying a search path for CMake modules to be loaded by the the include() or find_package() commands before checking the default modules that come with CMake.  |
+| CMAKE_SOURCE_DIR | Path to directory with Cmake |
+| CMAKE_INSTALL_RPATH  | The rpath to use for installed targets  |
+| CMAKE_INSTALL_RPATH_USE_LINK_PATH  | Add paths to linker search and installed rpath  |
+| CMAKE_CURRENT_BINARY_DIR  | The path to the binary directory currently being processed  |
 | APR_SYSTEM_LIBS  | Location of apr system libs  |
 | APR_INCLUDE_DIRECTORIES  | Location of apr header files  |
-| APR_INCLUDE_DIR  ||
-| APR_LIBRARIES  ||
+| APR_LIBRARIES  | Location of apr libraries  |
 | APR_PUBLIC_HEADERS_STATIC  | Location of apr public, static, header files  |
 | APR_PUBLIC_HEADERS_GENERATED  | Location of apr generated header files  |
 | APR_SOURCES  | Location of apr sources  |
@@ -140,59 +145,44 @@
 | POLICY_PATH  | Path to policy_regular  |
 | POLICY_GLOBAL_INCLUDE_PATH  | Global path to policy_regular  |
 | POLICY_MOCK_INCLUDE_PATH  | Path to the policy_external  |
-| CMAKE_INSTALL_RPATH  | The rpath to use for installed targets  |
-| CMAKE_INSTALL_RPATH_USE_LINK_PATH  | Add paths to linker search and installed rpath  |
+| APR_UTIL_SOURCE_DIRECTORY  | Directory fo Utils souses  |
+| APR_UTIL_BUILD_DIRECTORY  | Directory of Utils build  |
+| APR_UTIL_LIBS_DIRECTORY  | Directory of Utils libs  |
+| EXPAT_SOURCE_DIRECTORY  | Directory of Expat source  |
+| EXPAT_BUILD_DIRECTORY  | Directory of Expat build  |
+| EXPAT_LIBS_DIRECTORY  | Directory of Expat libraries  |
+| EXPAT_INCLUDE_DIRECTORY  | Directory of Expat headers  |
+| ENCRYPTION_INCLUDE_DIRECTORY  | Directory of Encryption headers  |
+| GMOCK_INCLUDE_DIRECTORY  | Directory of Gmock headers  |
+| GSTREAMER_gst_INCLUDE_DIR  | Directory of gst headers  |
+| GSTREAMER_gstconfig_INCLUDE_DIR  | Directory of gstconfig headers  |
+| BSON_INCLUDE_DIRECTORY  | Directory of Bson headers  |
+| HMI_COMMANDS_SOURCES  | Path to HMT Commands source files  | 
+| HMI_COMMANDS_SOURCES_JSON  | Paths to Commands source files json  |
+| HMI_COMMANDS_SOURCES_DBUS  | Paths to Commands source files Dbus  |
+| OPENSSL_INCLUDE_DIRECTORY  | Directory of openssl headers  |
+| MESSAGE_BROKER_INCLUDE_DIRECTORY | Directory of message broker headers  |
+| EVENT_ENGINE_PATHS  | Paths to event_engine  |
+| EVENT_ENGINE_SOURCE_DIR  | Directory of event_engine  |
+| MESSAGE_HELPER_SOURCE_DIR  | Directory of message helper source files  |
+| COMMANDS_SOURCE_DIR  | Directory of commands source  |
+| EXCLUDE_PATHS  | Paths which excludes  |
+| BOOST_INCLUDE_DIR  | Directory of boost heaaders |
+| MOBILE_COMMANDS_EXCLUDE_PATHS  | Paths which will be excluded from Mobile Command path  |
+| JSONCPP_INCLUDE_DIRECTORY  | Directory of Json headers  |
+| RC_SOURCE_DIR  | Directory of Remote Control source files  |
+| RC_TEST_DIR  | Directory of Remote Control test  |
+| RC_COMMANDS_DIR  | Directory of Remote Control commands  |
+| RC_SOURCES  | Remote Control source files  |
+| RC_COMMANDS_SOURCES  | Remote Control Commands source files  |
+| AM_SOURCE_DIR  | Directory of Application Manager Source files  |
+| AM_TEST_DIR  | Directory of Application Manager Test  |
+| AM_MOCK_DIR  | Directory of Application Manager Mock  |
 
-APR_UTIL_SOURCE_DIRECTORY
-APR_UTIL_BUILD_DIRECTORY
-APR_UTIL_LIBS_DIRECTORY
-EXPAT_SOURCE_DIRECTORY
-EXPAT_BUILD_DIRECTORY
-MSVC
-WIN32
-CMAKE_CURRENT_BINARY_DIR
-EXPAT_LIBS_DIRECTORY
-EXPAT_INCLUDE_DIRECTORY
-ENCRYPTION_INCLUDE_DIRECTORY
-GMOCK_INCLUDE_DIRECTORY
-CMAKE_USE_PTHREADS_INIT
-COMPILE_DEFINITIONS
-JSONCPP_INCLUDE_DIRECTORY
-GTEST_LINKED_AS_SHARED_LIBRARY  |   | Define to 1 when compiling tests that use Google Test as a shared library  |
-GSTREAMER_gst_INCLUDE_DIR
-GSTREAMER_gstconfig_INCLUDE_DIR
-BSON_INCLUDE_DIRECTORY
-OPENSSL_INCLUDE_DIRECTORY
-MESSAGE_BROKER_INCLUDE_DIRECTORY
-TABLE_STRUCT_SOURCES
-EVENT_ENGINE_PATHS
-EVENT_ENGINE_SOURCE_DIR
-MOBILE_COMMANDS_EXCLUDE_PATHS
-HMI_COMMANDS_SOURCES
-HMI_COMMANDS_SOURCES_JSON
-MESSAGE_HELPER_SOURCE_DIR
-COMMANDS_SOURCE_DIR
-EXCLUDE_PATHS
-BOOST_INCLUDE_DIR
-QT_HMI
-MOBILE_API
-RC_SOURCE_DIR
-RC_TEST_DIR
-RC_COMMANDS_DIR
-RC_SOURCES
-RC_COMMANDS_SOURCES
-PERMISSIONS
-OWNER_READ
-OWNER_WRITE
-OWNER_EXECUTE
-GROUP_READ
-GROUP_EXECUTE
-WORLD_READ
-WORLD_EXECUTE
 
-AM_SOURCE_DIR
-AM_TEST_DIR
-AM_MOCK_DIR
+
+
+
 
 
 
