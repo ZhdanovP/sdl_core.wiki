@@ -38,6 +38,7 @@
 | CMAKE_SYSTEM_NAME  | Linux\QNX  | Specify system name  |
 | CMAKE_CONFIGURATION_TYPES  | Debug\Release\RelWithDebInfo\etc.  | This specifies what build types (configurations) will be available  |
 | CMAKE_SYSTEM_PROCESSOR  | name  | The name of the CPU CMake is building for  |
+| CMAKE_BUILD_WITH_INSTALL_RPATH  | TRUE\FALSE  | Use the install path for the RPATH  |
 | COMMON_CONFIGURE_FLAGS  | flags such as (--with-apr=../apr-build)  | Uses for define additional flags to CONFIGURE_FLAGS  |
 | CONFIGURE_FLAGS  | flags  | Define the flags for log4cxx  |
 | DOXYGEN_FOUND  | OFF\ON  | Specify for generate doxygen directory if its doesn't exist  |
@@ -130,6 +131,8 @@
 | CMAKE_MODULE_PATH  | List of directories specifying a search path for CMake modules to be loaded by the the include() or find_package() commands before checking the default modules that come with CMake.  |
 | APR_SYSTEM_LIBS  | Location of apr system libs  |
 | APR_INCLUDE_DIRECTORIES  | Location of apr header files  |
+| APR_INCLUDE_DIR  ||
+| APR_LIBRARIES  ||
 | APR_PUBLIC_HEADERS_STATIC  | Location of apr public, static, header files  |
 | APR_PUBLIC_HEADERS_GENERATED  | Location of apr generated header files  |
 | APR_SOURCES  | Location of apr sources  |
@@ -137,9 +140,60 @@
 | POLICY_PATH  | Path to policy_regular  |
 | POLICY_GLOBAL_INCLUDE_PATH  | Global path to policy_regular  |
 | POLICY_MOCK_INCLUDE_PATH  | Path to the policy_external  |
-| CMAKE_BUILD_WITH_INSTALL_RPATH  | Use the install path for the RPATH  |
 | CMAKE_INSTALL_RPATH  | The rpath to use for installed targets  |
 | CMAKE_INSTALL_RPATH_USE_LINK_PATH  | Add paths to linker search and installed rpath  |
+
+APR_UTIL_SOURCE_DIRECTORY
+APR_UTIL_BUILD_DIRECTORY
+APR_UTIL_LIBS_DIRECTORY
+EXPAT_SOURCE_DIRECTORY
+EXPAT_BUILD_DIRECTORY
+MSVC
+WIN32
+CMAKE_CURRENT_BINARY_DIR
+EXPAT_LIBS_DIRECTORY
+EXPAT_INCLUDE_DIRECTORY
+ENCRYPTION_INCLUDE_DIRECTORY
+GMOCK_INCLUDE_DIRECTORY
+CMAKE_USE_PTHREADS_INIT
+COMPILE_DEFINITIONS
+JSONCPP_INCLUDE_DIRECTORY
+GTEST_LINKED_AS_SHARED_LIBRARY  |   | Define to 1 when compiling tests that use Google Test as a shared library  |
+GSTREAMER_gst_INCLUDE_DIR
+GSTREAMER_gstconfig_INCLUDE_DIR
+BSON_INCLUDE_DIRECTORY
+OPENSSL_INCLUDE_DIRECTORY
+MESSAGE_BROKER_INCLUDE_DIRECTORY
+TABLE_STRUCT_SOURCES
+EVENT_ENGINE_PATHS
+EVENT_ENGINE_SOURCE_DIR
+MOBILE_COMMANDS_EXCLUDE_PATHS
+HMI_COMMANDS_SOURCES
+HMI_COMMANDS_SOURCES_JSON
+MESSAGE_HELPER_SOURCE_DIR
+COMMANDS_SOURCE_DIR
+EXCLUDE_PATHS
+BOOST_INCLUDE_DIR
+QT_HMI
+MOBILE_API
+RC_SOURCE_DIR
+RC_TEST_DIR
+RC_COMMANDS_DIR
+RC_SOURCES
+RC_COMMANDS_SOURCES
+PERMISSIONS
+OWNER_READ
+OWNER_WRITE
+OWNER_EXECUTE
+GROUP_READ
+GROUP_EXECUTE
+WORLD_READ
+WORLD_EXECUTE
+
+AM_SOURCE_DIR
+AM_TEST_DIR
+AM_MOCK_DIR
+
 
 
 
