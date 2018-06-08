@@ -10,7 +10,6 @@
 | BUILD_examples  | OFF\ON  | build the examples for expat library  |
 | BUILD_tests  | OFF\ON  | build the tests for expat library  |
 | BUILD_shared  | OFF\ON  | build a shared expat library  |
-| Boost_INCLUDE_DIR  | path to include dir  | Path to a boost include files  |
 | BSON_LIB  | BSON_LIB-FOUND\NOTFOUND  | Define build bson or not |
 | CMAKE_AR  | path  | Path to a program  |
 | CMAKE_CXX_FLAGS  | cmake keys  | Flags used by the compiler during all build types  |
@@ -59,9 +58,7 @@
 | ENABLE_HMI_PTU_DECRYPTION  | OFF\ON  | Policy table update parsed by hmi  |
 | EXTENDED_MEDIA_MODE  | OFF\ON  | Turn on and off extended Madia Manager features relates to PulseAudio A2DP and GStreamer  |
 | EXTENDED_POLICY  | PROPRIETARY\HTTP\EXTERNAL_PROPRIETARY  | Policy mode  |
-| SQLITE3_INCLUDE_DIRS  | path  | the Sqlite3 include directory  |
 | SQLITE3_LIBRARY  | library name  | names of allowed sqlite3 library  |
-| UDEV_INCLUDE_DIR  | path  | where to find header files  |
 | UDEV_LIBRARIES  | library names | the libraries to link against udev  |
 | USE_COTIRE  | OFF\ON  | Use Cotire to speed up build (currently only for commands tests)  |
 | USE_GOLD_LD  | OFF\ON  | Use gold linker intead of GNU linker  |
@@ -81,11 +78,7 @@
 | ARCH_TYPE_OPTION  | x86/armv7  | HW architecture defenition  |
 | POLICY_OPTION  | -  | **not used**  |
 | SECURITY_OPTION  | SEC_OFF  | Security is turned OFF  |
-| COMPONENTS_DIR  | path  | Directory with SDL components  |
 | SNAPSHOT_TAG  | -  | **not used**  |
-| BUILDDIR  | -  | **not used**  |
-| pugixml_SOURCE_DIR  | path  | Path to pugixml directory  |
-| intergen_SOURCE_DIR  | path  | Path to intergen directory  |
 | TEST_HMI_INTERFACES  | common\buttons\navigation\basic_communication\tts\ui  | interfaces which should be generated from test_interface.xml  |
 | HMI_DBUS_API  | OFF\ON  | Support or not HMI Dbus  |
 | HMI_JSON_API  | OFF\ON  | Support or not HMI Json  |
@@ -104,7 +97,23 @@
 
 | Variable  | Description |
 | --- | --- |
+| Boost_INCLUDE_DIR  | path to include dir  | Path to a boost include files  |
+| BUILDDIR  | **not used**  |
 | CMAKE_SOURCE_DIR | Path to directory with Cmake |
+| COMPONENTS_DIR  | Directory with SDL components  |
+| SQLITE3_INCLUDE_DIRS  | The Sqlite3 include directory  |
+| UDEV_INCLUDE_DIR  | Where to find header files  |
+| pugixml_SOURCE_DIR  | Path to pugixml directory  |
+| intergen_SOURCE_DIR  | Path to intergen directory  |
+| DBUS_LIBS_DIRECTORY  | Path to dbus libs  |
+| DBUS_INCLUDE_DIRS  | Path to dbus header files  |
+| LOG4CXX_INCLUDE_DIRECTORY  | Path to log4cxx header files  |
+| RPATH_DIRECTORIES  | Path to dbus header files  |
+| PROJECT_SOURCE_DIR  | Path to dbus header files  |
+| MAKE_DIRECTORY  | Path to dbus header files  |
+| PROJECT_BINARY_DIR  | Path to dbus header files  |
+
+
 
 
 
