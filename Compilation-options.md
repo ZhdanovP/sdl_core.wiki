@@ -36,6 +36,10 @@
 | CMAKE_CXX_COMPILER  | compiler (g++-4.9)  | Specify the compilator and it's version |
 | CMAKE_SKIP_BUILD_RPATH  | TRUE\FALSE  | Use, i.e. don't skip the full RPATH for the build tree  |
 | CMAKE_SYSTEM_NAME  | Linux\QNX  | Specify system name  |
+| CMAKE_CONFIGURATION_TYPES  | Debug\Release\RelWithDebInfo\etc.  | This specifies what build types (configurations) will be available  |
+| CMAKE_SYSTEM_PROCESSOR  | name  | The name of the CPU CMake is building for  |
+| COMMON_CONFIGURE_FLAGS  | flags such as (--with-apr=../apr-build)  | Uses for define additional flags to CONFIGURE_FLAGS  |
+| CONFIGURE_FLAGS  | flags  | Define the flags for log4cxx  |
 | DOXYGEN_FOUND  | OFF\ON  | Specify for generate doxygen directory if its doesn't exist  |
 | DOXYGEN_ENABLE_DIAGRAMS  | OFF\ON  | Enable graphical diagram generation  |
 | DOXYGEN_ENABLE_DIAGRAMS_PARAM  | "YES"\"NO"  | Enable graphical diagram param  |
@@ -92,6 +96,8 @@
 | TEST_STATIC_LIBS  | OFF\ON  | Test programs use APR static libraries instead of shared libraries?  |
 | APR_HAVE_IPV6  | OFF\ON  | IPv6 support  |
 | INSTALL_PDB  | OFF\ON  | Install .pdb files (if generated)  |
+| USE_SOURCE_PERMISSIONS  | OFF\ON  | If USE_SOURCE_PERMISSIONS is specified and FILE_PERMISSIONS is not, file permissions will be copied from the source directory structure  |
+| MIN_WINDOWS_VER  | "Vista"\etc.  | Minimum Windows version  |
 
 ## Path variables
 
@@ -107,11 +113,34 @@
 | intergen_SOURCE_DIR  | Path to intergen directory  |
 | DBUS_LIBS_DIRECTORY  | Path to dbus libs  |
 | DBUS_INCLUDE_DIRS  | Path to dbus header files  |
+| LOG4CXX_SOURCE_DIRECTORY  | Path to log4cxx source files  |
+| LOG4CXX_SOURCE_INCLUDE_DIRECTORY  | Path to log4cxx source headers  |
+| LOG4CXX_BUILD_INCLUDE_DIRECTORY  | Path to log4cxx build headers  |
+| LOG4CXX_LIBS_DIRECTORY  | Path to log4cxx libraries  |
 | LOG4CXX_INCLUDE_DIRECTORY  | Path to log4cxx header files  |
-| RPATH_DIRECTORIES  | Path to dbus header files  |
-| PROJECT_SOURCE_DIR  | Path to dbus header files  |
-| MAKE_DIRECTORY  | Path to dbus header files  |
-| PROJECT_BINARY_DIR  | Path to dbus header files  |
+| LOG4CXX_BUILD_DIRECTORY  | Path to log4cxx build directorty  |
+| RPATH_DIRECTORIES  | Path to remote_control libs  |
+| PROJECT_SOURCE_DIR  | Path to project source code  |
+| MAKE_DIRECTORY  | Will create the given directories, also if their parent directories don’t exist yet  |
+| PROJECT_BINARY_DIR  | This is the binary directory of the most recent project() command  |
+| WORKING_DIRECTORY  | Working directory  |
+| GEN_TEST_CHAR_EXE  | Location of gen test exe  |
+| CMAKE_CURRENT_SOURCE_DIR  | -  |
+| ARCHIVE_OUTPUT_DIRECTORY  | -  |
+| CMAKE_MODULE_PATH  | -  |
+| APR_SYSTEM_LIBS  | -  |
+| APR_INCLUDE_DIRECTORIES  | -  |
+| APR_PUBLIC_HEADERS_STATIC  | -  |
+| APR_PUBLIC_HEADERS_GENERATED  | -  |
+| APR_SOURCES  | -  |
+| APR_TEST_SOURCES  | -  |
+| single_source_programs  | -  |
+| POLICY_PATH  | -  |
+| POLICY_GLOBAL_INCLUDE_PATH  | -  |
+| POLICY_MOCK_INCLUDE_PATH  | -  |
+| CMAKE_BUILD_WITH_INSTALL_RPATH  | -  |
+| CMAKE_INSTALL_RPATH  | -  |
+| CMAKE_INSTALL_RPATH_USE_LINK_PATH  | -  |
 
 
 
