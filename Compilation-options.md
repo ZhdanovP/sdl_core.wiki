@@ -125,22 +125,21 @@
 | PROJECT_BINARY_DIR  | This is the binary directory of the most recent project() command  |
 | WORKING_DIRECTORY  | Working directory  |
 | GEN_TEST_CHAR_EXE  | Location of gen test exe  |
-| CMAKE_CURRENT_SOURCE_DIR  | -  |
-| ARCHIVE_OUTPUT_DIRECTORY  | -  |
-| CMAKE_MODULE_PATH  | -  |
-| APR_SYSTEM_LIBS  | -  |
-| APR_INCLUDE_DIRECTORIES  | -  |
-| APR_PUBLIC_HEADERS_STATIC  | -  |
-| APR_PUBLIC_HEADERS_GENERATED  | -  |
-| APR_SOURCES  | -  |
-| APR_TEST_SOURCES  | -  |
-| single_source_programs  | -  |
-| POLICY_PATH  | -  |
-| POLICY_GLOBAL_INCLUDE_PATH  | -  |
-| POLICY_MOCK_INCLUDE_PATH  | -  |
-| CMAKE_BUILD_WITH_INSTALL_RPATH  | -  |
-| CMAKE_INSTALL_RPATH  | -  |
-| CMAKE_INSTALL_RPATH_USE_LINK_PATH  | -  |
+| CMAKE_CURRENT_SOURCE_DIR  | This the full path to the source directory that is currently being processed by cmake.  |
+| ARCHIVE_OUTPUT_DIRECTORY  | Output directory in which to build ARCHIVE target files.  |
+| CMAKE_MODULE_PATH  | List of directories specifying a search path for CMake modules to be loaded by the the include() or find_package() commands before checking the default modules that come with CMake.  |
+| APR_SYSTEM_LIBS  | Location of apr system libs  |
+| APR_INCLUDE_DIRECTORIES  | Location of apr header files  |
+| APR_PUBLIC_HEADERS_STATIC  | Location of apr public, static, header files  |
+| APR_PUBLIC_HEADERS_GENERATED  | Location of apr generated header files  |
+| APR_SOURCES  | Location of apr sources  |
+| APR_TEST_SOURCES  | Location of apr test sources  |
+| POLICY_PATH  | Path to policy_regular  |
+| POLICY_GLOBAL_INCLUDE_PATH  | Global path to policy_regular  |
+| POLICY_MOCK_INCLUDE_PATH  | Path to the policy_external  |
+| CMAKE_BUILD_WITH_INSTALL_RPATH  | Use the install path for the RPATH  |
+| CMAKE_INSTALL_RPATH  | The rpath to use for installed targets  |
+| CMAKE_INSTALL_RPATH_USE_LINK_PATH  | Add paths to linker search and installed rpath  |
 
 
 
