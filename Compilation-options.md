@@ -100,7 +100,11 @@
 | APR_HAVE_IPV6  | OFF\ON  | IPv6 support  |
 | INSTALL_PDB  | OFF\ON  | Install .pdb files (if generated)  |
 
+## Path variables
 
+| Variable  | Description |
+| --- | --- |
+| CMAKE_SOURCE_DIR | Path to directory with Cmake |
 
 
 
