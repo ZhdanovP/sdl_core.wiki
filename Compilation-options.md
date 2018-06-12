@@ -52,6 +52,7 @@
 | FORCE_3RD_PARTY_DBUS  | OFF\ON  | Define rebuild or not 3ed party dbus  |
 | EMHASHMAP_LIB  | EMHASHMAP_LIB-FOUND\NOTFOUND  | Path to a library  |
 | ENABLE_LOG  | OFF\ON  |Logging feature  |
+| EXTENDED_POLICY  | PROPRIETARY\HTTP\EXTERNAL_PROPRIETARY  | Policy mode  |
 | GIT_EXECUTABLE  | path  | Git command line client  |
 | PYTHON_EXECUTABLE  | path  | Path to a python program  |
 | REMOTE_CONTROL  | OFF\ON  | Enable Reverse functionality  |
