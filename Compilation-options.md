@@ -29,19 +29,17 @@
 | CMAKE_EXE_LINKER_FLAGS_RELEASE  | -  | **not used**  |
 | CMAKE_EXE_LINKER_FLAGS_RELWITH  | -  | **not used**  |
 | CMAKE_EXPORT_COMPILE_COMMANDS  | OFF\ON  | Enable/Disable output of compile commands during generation  |
-| CMAKE_INSTALL_PREFIX  | path  | Install path prefix, prepended onto install directories  |
-| CMAKE_LINKER  | path  | Path to a program  |
-| CMAKE_MAKE_PROGRAM  | path  | Path to a program  |
-| CMAKE_NM  | path  | Path to a program  |
-| CMAKE_OBJCOPY  | path  | Path to a program  |
-| CMAKE_OBJDUMP  | path  | Path to a program  |
-| CMAKE_RANLIB  | path  | Path to a program  |
-| CMAKE_STRIP  | path  | Path to a program  |
+| CMAKE_VERBOSE_MAKEFILE  | OFF\ON  | Enable verbose output from Makefile builds  |
 | CMAKE_SHARED_LINKER_FLAGS  | -  | **not used**  |
-| CMAKE_SHARED_LINKER_FLAGS _DEBUG | -  | **not used**  |
-| CMAKE_SHARED_LINKER_FLAGS _MINSIZE | -  | **not used**  |
-| CMAKE_SHARED_LINKER_FLAGS _RELEASE | -  | **not used**  |
-| CMAKE_SHARED_LINKER_FLAGS _RELWITH | -  | **not used**  |
+| CMAKE_SHARED_LINKER_FLAGS_DEBUG | -  | **not used**  |
+| CMAKE_SHARED_LINKER_FLAGS_MINSIZE | -  | **not used**  |
+| CMAKE_SHARED_LINKER_FLAGS_RELEASE | -  | **not used**  |
+| CMAKE_SHARED_LINKER_FLAGS_RELWITH | -  | **not used**  |
+| CMAKE_STATIC_LINKER_FLAGS | -  | **not used**  |
+| CMAKE_STATIC_LINKER_FLAGS_DEBUG | -  | **not used**  |
+| CMAKE_STATIC_LINKER_FLAGS_MINSIZE | -  | **not used**  |
+| CMAKE_STATIC_LINKER_FLAGS_RELEASE | -  | **not used**  |
+| CMAKE_STATIC_LINKER_FLAGS_RELWITH | -  | **not used**  |
 | CMAKE_SKIP_INSTALL_RPATH  | OFF\ON  | Do not include RPATHs in the install tree  |
 | CMAKE_SKIP_RPATH  | OFF\ON  | If true, do not add run time path information  |
 | CMAKE_BUILD_TYPE  | None\Debug\Release\RelWithDebInfo\MinSizeRel  | Choose the type of build  |
@@ -67,8 +65,6 @@
 | EMHASHMAP_LIB  | EMHASHMAP_LIB-FOUND\NOTFOUND  | Path to a library  |
 | ENABLE_LOG  | OFF\ON  |Logging feature  |
 | EXTENDED_POLICY  | PROPRIETARY\HTTP\EXTERNAL_PROPRIETARY  | Policy mode  |
-| GIT_EXECUTABLE  | path  | Git command line client  |
-| PYTHON_EXECUTABLE  | path  | Path to a python program  |
 | REMOTE_CONTROL  | OFF\ON  | Enable Reverse functionality  |
 | TELEMETRY_MONITOR  | OFF\ON  | Enable profiling time test util  |
 | ENABLE_LOG  | OFF\ON  | Logging feature  |
@@ -84,7 +80,7 @@
 | USE_GOLD_LD  | OFF\ON  | Use gold linker intead of GNU linker  |
 | USE_CCACHE  | OFF\ON  | Turn on\off ccache usage  |
 | USE_DISTCC  | OFF\ON  | Turn on\off distributed build_usage  |
-| HMI  | web\no  | Choose the HMI type  |
+| HMI  | web only  | Choose the HMI type  **not used**  |
 | XML_CONTEXT_BYTES  | nubmer of bytes (1024)  | Define to specify how much context to retain around the current parse point  |
 | XML_DTD  | OFF\ON  | Define to make parameter entity parsing functionality available  |
 | XML_NS  | OFF\ON  | Define to make XML Namespaces functionality available  |
@@ -106,8 +102,6 @@
 | APU_HAVE_CRYPTO  | OFF\ON  | Crypto support  |
 | APU_HAVE_ODBC  | OFF\ON  | Build ODBC DBD driver  |
 | APR_HAS_LDAP  | OFF\ON  | LDAP support  |
-| LDAP_LIBRARIES  | path to libs  | Path to LDAP libs  |
-| XMLLIB_LIBRARIES  | path to libs  | Path to XML libs  |
 | APR_BUILD_TESTAPR  | OFF\ON  | Build the test suite  |
 | TEST_STATIC_LIBS  | OFF\ON  | Test programs use APR static libraries instead of shared libraries?  |
 | APR_HAVE_IPV6  | OFF\ON  | IPv6 support  |
@@ -142,12 +136,20 @@
 | LOG4CXX_LIBS_DIRECTORY  | Path to log4cxx libraries  |
 | LOG4CXX_INCLUDE_DIRECTORY  | Path to log4cxx header files  |
 | LOG4CXX_BUILD_DIRECTORY  | Path to log4cxx build directorty  |
+| DOXYGEN_DOT_EXECUTABLE  | The path to the dot program used by doxygen  |
+| DOXYGEN_EXECUTABLE  | The path to the doxygen command  |
+| EMHASHMAP_INCLUDE_DIRECTORY  | Path to emhashmap include files  |
+| EMHASHMAP_LIB  | Path to emhashmap libraries  |
+| GIT_EXECUTABLE  | Git command line client  |
+| PYTHON_EXECUTABLE  | Path to a python program  |
 | RPATH_DIRECTORIES  | Path to remote_control libs  |
 | PROJECT_SOURCE_DIR  | Path to project source code  |
 | MAKE_DIRECTORY  | Will create the given directories, also if their parent directories don’t exist yet  |
 | PROJECT_BINARY_DIR  | This is the binary directory of the most recent project() command  |
 | WORKING_DIRECTORY  | Working directory  |
 | GEN_TEST_CHAR_EXE  | Location of gen test exe  |
+| LDAP_LIBRARIES  | Path to LDAP libs  |
+| XMLLIB_LIBRARIES  | Path to XML libs  |
 | CMAKE_CURRENT_SOURCE_DIR  | This the full path to the source directory that is currently being processed by cmake.  |
 | ARCHIVE_OUTPUT_DIRECTORY  | Output directory in which to build ARCHIVE target files.  |
 | CMAKE_MODULE_PATH  | List of directories specifying a search path for CMake modules to be loaded by the the include() or find_package() commands before checking the default modules that come with CMake.  |
@@ -156,6 +158,14 @@
 | CMAKE_MODULE_LINKER_FLAGS_MINSIZE  | -  | **not used**  |
 | CMAKE_MODULE_LINKER_FLAGS_RELEASE  | -  | **not used**  |
 | CMAKE_MODULE_LINKER_FLAGS_RELWITH  | -  | **not used**  |
+| CMAKE_INSTALL_PREFIX  | Install directory used by install  |
+| CMAKE_LINKER  | Linker flags to be used to create executables  |
+| CMAKE_MAKE_PROGRAM  | Tool that can launch the native build system  |
+| CMAKE_NM  | Path to a program  |
+| CMAKE_OBJCOPY  | Path to a program  |
+| CMAKE_OBJDUMP  | Path to a program  |
+| CMAKE_RANLIB  | Path to a program  |
+| CMAKE_STRIP  | Path to a program  |
 | CMAKE_SOURCE_DIR | Path to directory with Cmake |
 | CMAKE_INSTALL_RPATH  | The rpath to use for installed targets  |
 | CMAKE_INSTALL_RPATH_USE_LINK_PATH  | Add paths to linker search and installed rpath  |
@@ -203,6 +213,10 @@
 | AM_SOURCE_DIR  | Directory of Application Manager Source files  |
 | AM_TEST_DIR  | Directory of Application Manager Test  |
 | AM_MOCK_DIR  | Directory of Application Manager Mock  |
+| OPENSSL_CRYPTO_LIBRARY  | The OpenSSL crypto library  |
+| OPENSSL_INCLUDE_DIR  | The OpenSSL include directory  |
+| OPENSSL_INCLUDE_DIR  | The OpenSSL SSL library  |
+| PKG_CONFIG_EXECUTABLE  | Pathname of the pkg-config program  |
 
 
 
