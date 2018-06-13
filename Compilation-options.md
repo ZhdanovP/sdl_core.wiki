@@ -150,11 +150,11 @@
 | CMAKE_CURRENT_SOURCE_DIR  | This the full path to the source directory that is currently being processed by cmake.  |
 | ARCHIVE_OUTPUT_DIRECTORY  | Output directory in which to build ARCHIVE target files.  |
 | CMAKE_MODULE_PATH  | List of directories specifying a search path for CMake modules to be loaded by the the include() or find_package() commands before checking the default modules that come with CMake.  |
-| CMAKE_MODULE_LINKER_FLAGS  | -  | **not used**  |
-| CMAKE_MODULE_LINKER_FLAGS_DEBUG  | -  | **not used**  |
-| CMAKE_MODULE_LINKER_FLAGS_MINSIZE  | -  | **not used**  |
-| CMAKE_MODULE_LINKER_FLAGS_RELEASE  | -  | **not used**  |
-| CMAKE_MODULE_LINKER_FLAGS_RELWITH  | -  | **not used**  |
+| CMAKE_MODULE_LINKER_FLAGS  | **not used**  |
+| CMAKE_MODULE_LINKER_FLAGS_DEBUG  | **not used**  |
+| CMAKE_MODULE_LINKER_FLAGS_MINSIZE  | **not used**  |
+| CMAKE_MODULE_LINKER_FLAGS_RELEASE  | **not used**  |
+| CMAKE_MODULE_LINKER_FLAGS_RELWITH  | **not used**  |
 | CMAKE_INSTALL_PREFIX  | Install directory used by install  |
 | CMAKE_LINKER  | Linker flags to be used to create executables  |
 | CMAKE_MAKE_PROGRAM  | Tool that can launch the native build system  |
