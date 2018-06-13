@@ -11,13 +11,11 @@
 | BUILD_tests  | OFF\ON  | build the tests for expat library  |
 | BUILD_shared  | OFF\ON  | build a shared expat library  |
 | BSON_LIB  | BSON_LIB-FOUND\NOTFOUND  | Define build bson or not |
-| CMAKE_AR  | path  | Path to a program  |
 | CMAKE_CXX_FLAGS  | -  | **not used**  |
 | CMAKE_CXX_FLAGS_DEBUG  | cmake keys  | Flags used by the compiler during debug builds  |
 | CMAKE_CXX_FLAGS_MINSIZEREL  | cmake keys(-Os -DNDEBUG)  | Flags used by the compiler during release builds for minimum size  |
 | CMAKE_CXX_FLAGS_RELEASE  | cmake keys(-O3 -DNDEBUG)  | Flags used by the compiler during release builds  |
 | CMAKE_CXX_FLAGS_RELWITHDEBINFO  | cmake keys(-O2 -g -DNDEBUG)  | Flags used by the compiler during release builds with debug info  |
-| CMAKE_C_COMPILER  | path  | path to C compiler  |
 | CMAKE_C_FLAGS  | -  | **not used**  |
 | CMAKE_C_FLAGS_DEBUG  | cmake keys(-g)  | Flags used by the compiler during debug builds  |
 | CMAKE_C_FLAGS_MINSIZEREL  | cmake keys(-Os -DNDEBUG)  | Flags used by the compiler during release builds for minimum size  |
@@ -43,7 +41,6 @@
 | CMAKE_SKIP_INSTALL_RPATH  | OFF\ON  | Do not include RPATHs in the install tree  |
 | CMAKE_SKIP_RPATH  | OFF\ON  | If true, do not add run time path information  |
 | CMAKE_BUILD_TYPE  | None\Debug\Release\RelWithDebInfo\MinSizeRel  | Choose the type of build  |
-| CMAKE_INSTALL_PREFIX  | path (/usr/local)  | Specify the install location  |
 | CMAKE_CXX_COMPILER  | compiler (g++-4.9)  | Specify the compilator and it's version |
 | CMAKE_SKIP_BUILD_RPATH  | TRUE\FALSE  | Use, i.e. don't skip the full RPATH for the build tree  |
 | CMAKE_SYSTEM_NAME  | Linux\QNX  | Specify system name  |
@@ -170,6 +167,9 @@
 | CMAKE_INSTALL_RPATH  | The rpath to use for installed targets  |
 | CMAKE_INSTALL_RPATH_USE_LINK_PATH  | Add paths to linker search and installed rpath  |
 | CMAKE_CURRENT_BINARY_DIR  | The path to the binary directory currently being processed  |
+| CMAKE_INSTALL_PREFIX  | Specify the install location  |
+| CMAKE_AR  | Name of archiving tool for static libraries  |
+| CMAKE_C_COMPILER  | Path to C compiler  |
 | APR_SYSTEM_LIBS  | Location of apr system libs  |
 | APR_INCLUDE_DIRECTORIES  | Location of apr header files  |
 | APR_LIBRARIES  | Location of apr libraries  |
