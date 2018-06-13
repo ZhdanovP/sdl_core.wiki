@@ -57,7 +57,6 @@
 | PYTHON_EXECUTABLE  | path  | Path to a python program  |
 | REMOTE_CONTROL  | OFF\ON  | Enable Reverse functionality  |
 | TELEMETRY_MONITOR  | OFF\ON  | Enable profiling time test util  |
-| CCACHE_FOUND  | CCACHE_FOUND-FOUND\NOTFOUND  | If the cache is found - use CCache for compilation.  |
 | ENABLE_LOG  | OFF\ON  | Logging feature  |
 | ENABLE_GCOV  | OFF\ON  | gcov code coverage feature  |
 | ENABLE_SANITIZE  | OFF\ON  | Sanitize tool  |
@@ -108,8 +107,14 @@
 
 | Variable  | Description |
 | --- | --- |
-| Boost_INCLUDE_DIR  | path to include dir  | Path to a boost include files  |
+| Boost_INCLUDE_DIR  | Path to a boost include files  |
+| Boost_DIR  | Boost_DIR-NOTFOUND\FOUND  | Path to a boost include files  |
+| Boost_LIBRARY_DIR_DEBUG | Path to a boost library debug directory  |
+| Boost_LIBRARY_DIR_RELEASE | Path to a boost library release directory  |
+| Boost_SYSTEM_LIBRARY_DEBUG | Path to a boost library system debug directory  |
+| Boost_SYSTEM_LIBRARY_RELEASE | Path to a boost library system release directory  |
 | BUILDDIR  | **not used**  |
+| CCACHE_FOUND  | CCACHE_FOUND-FOUND\NOTFOUND  | Path to CCache bin. If the cache is found - use CCache for compilation.  |
 | COMPONENTS_DIR  | Directory with SDL components  |
 | SQLITE3_INCLUDE_DIRS  | The Sqlite3 include directory  |
 | UDEV_INCLUDE_DIR  | Where to find header files  |
