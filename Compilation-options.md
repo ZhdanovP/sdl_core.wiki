@@ -12,17 +12,23 @@
 | BUILD_shared  | OFF\ON  | build a shared expat library  |
 | BSON_LIB  | BSON_LIB-FOUND\NOTFOUND  | Define build bson or not |
 | CMAKE_AR  | path  | Path to a program  |
-| CMAKE_CXX_FLAGS  | cmake keys  | Flags used by the compiler during all build types  |
+| CMAKE_CXX_FLAGS  | -  | **not used**  |
 | CMAKE_CXX_FLAGS_DEBUG  | cmake keys  | Flags used by the compiler during debug builds  |
 | CMAKE_CXX_FLAGS_MINSIZEREL  | cmake keys(-Os -DNDEBUG)  | Flags used by the compiler during release builds for minimum size  |
 | CMAKE_CXX_FLAGS_RELEASE  | cmake keys(-O3 -DNDEBUG)  | Flags used by the compiler during release builds  |
 | CMAKE_CXX_FLAGS_RELWITHDEBINFO  | cmake keys(-O2 -g -DNDEBUG)  | Flags used by the compiler during release builds with debug info  |
 | CMAKE_C_COMPILER  | path  | path to C compiler  |
+| CMAKE_C_FLAGS  | -  | **not used**  |
 | CMAKE_C_FLAGS_DEBUG  | cmake keys(-g)  | Flags used by the compiler during debug builds  |
 | CMAKE_C_FLAGS_MINSIZEREL  | cmake keys(-Os -DNDEBUG)  | Flags used by the compiler during release builds for minimum size  |
 | CMAKE_C_FLAGS_RELEASE  | cmake keys(-O3 -DNDEBUG)  | Flags used by the compiler during release builds  |
 | CMAKE_C_FLAGS_RELWITHDEBINFO  | cmake keys(-O2 -g -DNDEBUG)  | Flags used by the compiler during release builds with debug info  |
-| CMAKE_EXE_LINKER_FLAGS  | keys for cmake  | Flags used by the linker  |
+| CMAKE_EXE_LINKER_FLAGS  | -  | **not used**  |
+| CMAKE_EXE_LINKER_FLAGS_DEBUG  | -  | **not used**  |
+| CMAKE_EXE_LINKER_FLAGS_MINSIZE  | -  | **not used**  |
+| CMAKE_EXE_LINKER_FLAGS_RELEASE  | -  | **not used**  |
+| CMAKE_EXE_LINKER_FLAGS_RELWITH  | -  | **not used**  |
+| CMAKE_EXPORT_COMPILE_COMMANDS  | OFF\ON  | Enable/Disable output of compile commands during generation  |
 | CMAKE_INSTALL_PREFIX  | path  | Install path prefix, prepended onto install directories  |
 | CMAKE_LINKER  | path  | Path to a program  |
 | CMAKE_MAKE_PROGRAM  | path  | Path to a program  |
@@ -31,12 +37,20 @@
 | CMAKE_OBJDUMP  | path  | Path to a program  |
 | CMAKE_RANLIB  | path  | Path to a program  |
 | CMAKE_STRIP  | path  | Path to a program  |
+| CMAKE_SHARED_LINKER_FLAGS  | -  | **not used**  |
+| CMAKE_SHARED_LINKER_FLAGS _DEBUG | -  | **not used**  |
+| CMAKE_SHARED_LINKER_FLAGS _MINSIZE | -  | **not used**  |
+| CMAKE_SHARED_LINKER_FLAGS _RELEASE | -  | **not used**  |
+| CMAKE_SHARED_LINKER_FLAGS _RELWITH | -  | **not used**  |
+| CMAKE_SKIP_INSTALL_RPATH  | OFF\ON  | Do not include RPATHs in the install tree  |
+| CMAKE_SKIP_RPATH  | OFF\ON  | If true, do not add run time path information  |
 | CMAKE_BUILD_TYPE  | None\Debug\Release\RelWithDebInfo\MinSizeRel  | Choose the type of build  |
 | CMAKE_INSTALL_PREFIX  | path (/usr/local)  | Specify the install location  |
 | CMAKE_CXX_COMPILER  | compiler (g++-4.9)  | Specify the compilator and it's version |
 | CMAKE_SKIP_BUILD_RPATH  | TRUE\FALSE  | Use, i.e. don't skip the full RPATH for the build tree  |
 | CMAKE_SYSTEM_NAME  | Linux\QNX  | Specify system name  |
 | CMAKE_CONFIGURATION_TYPES  | Debug\Release\RelWithDebInfo\etc.  | This specifies what build types (configurations) will be available  |
+| CMAKE_COLOR_MAKEFILE  | OFF\ON  | Enables color output when using the Makefile generator  |
 | CMAKE_SYSTEM_PROCESSOR  | name  | The name of the CPU CMake is building for  |
 | CMAKE_BUILD_WITH_INSTALL_RPATH  | TRUE\FALSE  | Use the install path for the RPATH  |
 | CMAKE_USE_PTHREADS_INIT  | FALSE\TRUE  | Using pthreads or not  |
@@ -108,13 +122,13 @@
 | Variable  | Description |
 | --- | --- |
 | Boost_INCLUDE_DIR  | Path to a boost include files  |
-| Boost_DIR  | Boost_DIR-NOTFOUND\FOUND  | Path to a boost include files  |
+| Boost_DIR  | Path to a boost include files. Boost_DIR-NOTFOUND if not specified  |
 | Boost_LIBRARY_DIR_DEBUG | Path to a boost library debug directory  |
 | Boost_LIBRARY_DIR_RELEASE | Path to a boost library release directory  |
 | Boost_SYSTEM_LIBRARY_DEBUG | Path to a boost library system debug directory  |
 | Boost_SYSTEM_LIBRARY_RELEASE | Path to a boost library system release directory  |
 | BUILDDIR  | **not used**  |
-| CCACHE_FOUND  | CCACHE_FOUND-FOUND\NOTFOUND  | Path to CCache bin. If the cache is found - use CCache for compilation.  |
+| CCACHE_FOUND  | Path to CCache bin. If the cache is found - use CCache for compilation. CCACHE_FOUND-FOUND if not specified  |
 | COMPONENTS_DIR  | Directory with SDL components  |
 | SQLITE3_INCLUDE_DIRS  | The Sqlite3 include directory  |
 | UDEV_INCLUDE_DIR  | Where to find header files  |
@@ -137,6 +151,11 @@
 | CMAKE_CURRENT_SOURCE_DIR  | This the full path to the source directory that is currently being processed by cmake.  |
 | ARCHIVE_OUTPUT_DIRECTORY  | Output directory in which to build ARCHIVE target files.  |
 | CMAKE_MODULE_PATH  | List of directories specifying a search path for CMake modules to be loaded by the the include() or find_package() commands before checking the default modules that come with CMake.  |
+| CMAKE_MODULE_LINKER_FLAGS  | -  | **not used**  |
+| CMAKE_MODULE_LINKER_FLAGS_DEBUG  | -  | **not used**  |
+| CMAKE_MODULE_LINKER_FLAGS_MINSIZE  | -  | **not used**  |
+| CMAKE_MODULE_LINKER_FLAGS_RELEASE  | -  | **not used**  |
+| CMAKE_MODULE_LINKER_FLAGS_RELWITH  | -  | **not used**  |
 | CMAKE_SOURCE_DIR | Path to directory with Cmake |
 | CMAKE_INSTALL_RPATH  | The rpath to use for installed targets  |
 | CMAKE_INSTALL_RPATH_USE_LINK_PATH  | Add paths to linker search and installed rpath  |
