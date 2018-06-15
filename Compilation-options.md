@@ -90,16 +90,16 @@
 | SECURITY_OPTION  | SEC_OFF  | Security is turned OFF  |
 | SNAPSHOT_TAG  | -  | **not used**  |
 | TEST_HMI_INTERFACES  | common\buttons\navigation\basic_communication\tts\ui  | interfaces which should be generated from test_interface.xml  |
-| HMI_DBUS_API  | OFF\**ON**  | Support or not HMI Dbus  |
-| HMI_JSON_API  | OFF\**ON**  | Support or not HMI Json  |
+| HMI_DBUS_API  | OFF\ **ON**  | Support or not HMI Dbus  |
+| HMI_JSON_API  | OFF\ **ON**  | Support or not HMI Json  |
 | GCOV_FLAGS  | string(**-ftest-coverage -fprofile-arcs or empty**)  | Configure flags for gcov when the code coverage config is enabled  |
 | APU_HAVE_CRYPTO  | **OFF**\ON  | Crypto support  |
-| APU_HAVE_ODBC  | OFF\**ON**  | Build ODBC DBD driver  |
-| APR_HAS_LDAP  | OFF\**ON**  | LDAP support  |
+| APU_HAVE_ODBC  | OFF\ **ON**  | Build ODBC DBD driver  |
+| APR_HAS_LDAP  | OFF\ **ON**  | LDAP support  |
 | APR_BUILD_TESTAPR  | **OFF**\ON  | Build the test suite  |
 | TEST_STATIC_LIBS  | **OFF**\ON  | Test programs use APR static libraries instead of shared libraries?  |
-| APR_HAVE_IPV6  | OFF\**ON**  | IPv6 support  |
-| INSTALL_PDB  | OFF\**ON**  | Install .pdb files (if generated)  |
+| APR_HAVE_IPV6  | OFF\ **ON**  | IPv6 support  |
+| INSTALL_PDB  | OFF\ **ON**  | Install .pdb files (if generated)  |
 | USE_SOURCE_PERMISSIONS  | OFF\ON  | If USE_SOURCE_PERMISSIONS is specified and FILE_PERMISSIONS is not, file permissions will be copied from the source directory structure  |
 | MIN_WINDOWS_VER  | **"Vista"**\etc.  | Minimum Windows version  |
 | MSVC  | TRUE\FALSE  | Set to true when the compiler is some version of Microsoft Visual C++ or another compiler simulating Visual C++  |
