@@ -1,15 +1,15 @@
 | Option  | Values | Description |
 | --- | --- | --- |
-| EXTENDED_MEDIA_MODE  | OFF\ON  | Turn on and off extended Madia Manager features relates to PulseAudio A2DP and GStreamer  |
+| EXTENDED_MEDIA_MODE  | **OFF**\ON  | Turn on and off extended Madia Manager features relates to PulseAudio A2DP and GStreamer  |
 | BUILD_SHARED_LIBS  | **OFF**\ON  | Build shared libraries (DLLs) instead of static library  |
-| BUILD_BT_SUPPORT  | OFF\**ON**  | Bluetooth support  |
-| BUILD_USB_SUPPORT  | OFF\**ON**  | libusb support  |
-| BUILD_BACKTRACE_SUPPORT  | OFF\**ON**  | backtrace support  |
+| BUILD_BT_SUPPORT  | OFF\ **ON**  | Bluetooth support  |
+| BUILD_USB_SUPPORT  | OFF\ **ON**  | libusb support  |
+| BUILD_BACKTRACE_SUPPORT  | OFF\ **ON**  | backtrace support  |
 | BUILD_TESTS  | **OFF**\ON  | Possibility to build and run tests  |
 | BUILD_tools  | **OFF**\ON  | build the xmlwf tool for expat library  |
 | BUILD_examples  | **OFF**\ON  | build the examples for expat library  |
 | BUILD_tests  | **OFF**\ON  | build the tests for expat library  |
-| BUILD_shared  | OFF\**ON**  | build a shared expat library  |
+| BUILD_shared  | OFF\ **ON**  | build a shared expat library  |
 | CMAKE_CXX_FLAGS  | -  | **not used**  |
 | CMAKE_CXX_FLAGS_DEBUG  | cmake keys(**-g**)  | Flags used by the compiler during debug builds  |
 | CMAKE_CXX_FLAGS_MINSIZEREL  | cmake keys(**-Os -DNDEBUG**)  | Flags used by the compiler during release builds for minimum size  |
@@ -44,7 +44,7 @@
 | CMAKE_SKIP_BUILD_RPATH  | TRUE\FALSE  | Use, i.e. don't skip the full RPATH for the build tree  |
 | CMAKE_SYSTEM_NAME  | Linux\QNX  | Specify system name  |
 | CMAKE_CONFIGURATION_TYPES  | Debug\Release\RelWithDebInfo\etc.  | This specifies what build types (configurations) will be available  |
-| CMAKE_COLOR_MAKEFILE  | OFF\**ON**  | Enables color output when using the Makefile generator  |
+| CMAKE_COLOR_MAKEFILE  | OFF\ **ON**  | Enables color output when using the Makefile generator  |
 | CMAKE_SYSTEM_PROCESSOR  | name  | The name of the CPU CMake is building for  |
 | CMAKE_BUILD_WITH_INSTALL_RPATH  | TRUE\FALSE  | Use the install path for the RPATH  |
 | CMAKE_USE_PTHREADS_INIT  | FALSE\TRUE  | Using pthreads or not  |
