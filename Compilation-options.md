@@ -50,35 +50,36 @@
 | CMAKE_USE_PTHREADS_INIT  | FALSE\TRUE  | Using pthreads or not  |
 | COMMON_CONFIGURE_FLAGS  | flags such as (**--with-apr=../apr-build**)  | Uses for define additional flags to CONFIGURE_FLAGS  |
 | CONFIGURE_FLAGS  | flags  | Define the flags for log4cxx  |
-| DOXYGEN_FOUND  | OFF\ON  | Specify for generate doxygen directory if its doesn't exist  |
+| DOXYGEN_FOUND  | -  | Specify for generate doxygen directory if its doesn't exist  |
 | DOXYGEN_ENABLE_DIAGRAMS  | OFF\ON  | Enable graphical diagram generation  |
 | DOXYGEN_ENABLE_DIAGRAMS_PARAM  | "YES"\"NO"  | Enable graphical diagram param  |
-| DOXYGEN_EXECUTABLE  | DOXYGEN_EXECUTABLE-FOUND\**NOTFOUND**  | Doxygen documentation generation tool (http://www.doxygen.org)  |
-| NO_REBUILD_3RD_PARTY  | OFF\ON  | If NO that the NO_REBUILD_3RD_PARTY_LOGGER will be set in ON  |
-| NO_REBUILD_3RD_PARTY_LOGGER  | OFF\ON  | Define rebuild or not 3rd party logger  |
-| APR_INSTALL_PRIVATE_H  | OFF\ON  | Install selected private .h files (for httpd)  |
-| FORCE_3RD_PARTY_DBUS  | OFF\ON  | Define rebuild or not 3ed party dbus  |
-| ENABLE_LOG  | OFF\**ON**  |Logging feature  |
+| DOXYGEN_EXECUTABLE  | DOXYGEN_EXECUTABLE-FOUND\ **NOTFOUND**  | Doxygen documentation generation tool (http://www.doxygen.org)  |
+| NO_REBUILD_3RD_PARTY  | OFF\ **ON**  | If NO that the NO_REBUILD_3RD_PARTY_LOGGER will be set in ON  |
+| NO_REBUILD_3RD_PARTY_LOGGER  | **OFF**\ON  | Define rebuild or not 3rd party logger  |
+| APR_INSTALL_PRIVATE_H  | **OFF**\ON  | Install selected private .h files (for httpd)  |
+| FORCE_3RD_PARTY_DBUS  | OFF\ **ON**  | Define rebuild or not 3ed party dbus  |
+| FORCE_3RD_PARTY_LOGGER  | OFF\ **ON**  | Define rebuild or not 3ed party logger  |
+| ENABLE_LOG  | OFF\ **ON**  |Logging feature  |
 | EXTENDED_POLICY  | PROPRIETARY\HTTP\**EXTERNAL_PROPRIETARY**  | Policy mode  |
-| REMOTE_CONTROL  | OFF\**ON**  | Enable Reverse functionality  |
-| TELEMETRY_MONITOR  | OFF\**ON**  | Enable profiling time test util  |
-| ENABLE_LOG  | OFF\**ON**  | Logging feature  |
+| REMOTE_CONTROL  | OFF\ **ON**  | Enable Reverse functionality  |
+| TELEMETRY_MONITOR  | OFF\ **ON**  | Enable profiling time test util  |
+| ENABLE_LOG  | OFF\ **ON**  | Logging feature  |
 | ENABLE_GCOV  | **OFF**\ON  | gcov code coverage feature  |
 | ENABLE_SANITIZE  | **OFF**\ON  | Sanitize tool  |
-| ENABLE_SECURITY  | OFF\**ON**  | Security Ford protocol protection  |
-| ENABLE_HMI_PTU_DECRYPTION  | OFF\**ON**  | Policy table update parsed by hmi  |
+| ENABLE_SECURITY  | OFF\ **ON**  | Security Ford protocol protection  |
+| ENABLE_HMI_PTU_DECRYPTION  | OFF\ **ON**  | Policy table update parsed by hmi  |
 | EXTENDED_MEDIA_MODE  | **OFF**\ON  | Turn on and off extended Madia Manager features relates to PulseAudio A2DP and GStreamer  |
 | UDEV_LIBRARIES  | library names | the libraries to link against udev  |
-| USE_COTIRE  | OFF\**ON**  | Use Cotire to speed up build (currently only for commands tests)  |
-| USE_GOLD_LD  | OFF\**ON**  | Use gold linker intead of GNU linker  |
-| USE_CCACHE  | OFF\**ON**  | Turn on\off ccache usage  |
+| USE_COTIRE  | OFF\ **ON**  | Use Cotire to speed up build (currently only for commands tests)  |
+| USE_GOLD_LD  | OFF\ **ON**  | Use gold linker intead of GNU linker  |
+| USE_CCACHE  | OFF\ **ON**  | Turn on\off ccache usage  |
 | USE_DISTCC  | **OFF**\ON  | Turn on\off distributed build_usage  |
 | HMI  | **web** only  | Choose the HMI type  **not used**  |
 | XML_CONTEXT_BYTES  | nubmer of bytes (**1024**)  | Define to specify how much context to retain around the current parse point  |
-| XML_DTD  | OFF\**ON**  | Define to make parameter entity parsing functionality available  |
-| XML_NS  | OFF\**ON**  | Define to make XML Namespaces functionality available  |
-| OS_TYPE_OPTION  | QNX  | set build process for QNX or not  |
-| HMI_TYPE_OPTION  | NONE  | select HMI none or select HTML5 HMI othervice  |
+| XML_DTD  | OFF\ **ON**  | Define to make parameter entity parsing functionality available  |
+| XML_NS  | OFF\ **ON**  | Define to make XML Namespaces functionality available  |
+| OS_TYPE_OPTION  | OS_TYPE  | set build process for QNX or not  |
+| HMI_TYPE_OPTION  | HMI_TYPE  | select HMI none or select HTML5 HMI othervice  |
 | TARGET_OPTION  | -  | **not used**  |
 | MEDIA_MODE_OPTION  | EXTENDED_MEDIA  | select extended media mode  |
 | HMI_ADAPTER_OPTION  | MESSAGEBROKER\DBUS  | Selected HMI adapter  |
