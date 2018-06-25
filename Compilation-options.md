@@ -60,7 +60,7 @@
 | FORCE_3RD_PARTY_DBUS  | OFF\ **ON**  | Define rebuild or not 3ed party dbus  |
 | FORCE_3RD_PARTY_LOGGER  | OFF\ **ON**  | Define rebuild or not 3ed party logger  |
 | ENABLE_LOG  | OFF\ **ON**  |Logging feature  |
-| EXTENDED_POLICY  | PROPRIETARY\HTTP\**EXTERNAL_PROPRIETARY**  | Policy mode  |
+| EXTENDED_POLICY  | PROPRIETARY\HTTP\ **EXTERNAL_PROPRIETARY**  | Policy mode  |
 | REMOTE_CONTROL  | OFF\ **ON**  | Enable Reverse functionality  |
 | TELEMETRY_MONITOR  | OFF\ **ON**  | Enable profiling time test util  |
 | ENABLE_LOG  | OFF\ **ON**  | Logging feature  |
